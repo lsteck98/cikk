@@ -1,0 +1,4 @@
+ALTER TABLE offer_slips
+  ADD COLUMN IF NOT EXISTS lma DECIMAL(8,2) DEFAULT NULL,
+  ADD COLUMN IF NOT EXISTS submissionKey CHAR(36) DEFAULT NULL,
+  ADD UNIQUE INDEX IF NOT EXISTS offer_slips_submission_key (submissionKey);

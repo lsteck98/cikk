@@ -1,0 +1,24 @@
+{
+    "churchName": "THE CHURCH IN KOTA KINABALU",
+    "login": "Login",
+    "register": "Register",
+    "accountMenu": {"admin": "Admin Page", "account": "My Account", "logout": "Logout", "logoutFailed": "Could not log out."},
+    "home": "Home",
+    "beliefs": "Beliefs",
+    "churchNews": "Church News",
+    "events": "Upcoming Events",
+    "servicePerfecting": "Service Perfecting",
+    "offering": "Offering",
+    "contact": "Contact Us",
+    "contactPage": {
+        "intro": "Send us a message and leave a phone number where we can reach you.",
+        "name": "Full name",
+        "phone": "Phone number",
+        "message": "Message",
+        "send": "Send message",
+        "requiredFields": "Please enter your name, phone number, and message.",
+        "sending": "Sending…",
+        "sent": "Your message was sent.",
+        "sendError": "We couldn't send your message. Please try again later."
+    }
+}

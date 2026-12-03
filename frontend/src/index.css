@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  background: white;
+}
+@layer components {
+  .page-title {
+    @apply text-center font-serif text-3xl font-semibold tracking-wide text-[#1e2b50] sm:text-4xl;
+  }
+
+  .page-description {
+    @apply mx-auto mt-5 max-w-3xl text-center font-serif text-base leading-relaxed text-slate-600 sm:text-lg;
+  }
+}
+
+@layer components {
+  .event-description {
+    @apply text-[17px] leading-relaxed sm:text-lg;
+  }
+
+  :is(.event-description, .service-perfecting-message) :where([style*="font-size" i], font[size]) {
+    font-size: inherit !important;
+  }
+}

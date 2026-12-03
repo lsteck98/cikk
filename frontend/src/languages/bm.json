@@ -1,0 +1,24 @@
+{
+  "churchName": "GEREJA DI KOTA KINABALU",
+  "login": "Log Masuk",
+  "register": "Daftar",
+  "accountMenu": {"admin": "Halaman Pentadbir", "account": "Akaun Saya", "logout": "Log keluar", "logoutFailed": "Tidak dapat log keluar."},
+  "home": "Laman Utama",
+  "beliefs": "Kepercayaan Kami",
+  "churchNews": "Buletin Gereja",
+  "events": "Persidangan/Penyempurnaan",
+  "servicePerfecting": "Penyempurnaan Pelayanan",
+  "offering": "Persembahan",
+  "contact": "Hubungi Kami",
+  "contactPage": {
+    "intro": "Hantar mesej dan sertakan nombor telefon supaya kami boleh menghubungi anda.",
+    "name": "Nama penuh",
+    "phone": "Nombor telefon",
+    "message": "Mesej",
+    "send": "Hantar mesej",
+    "requiredFields": "Sila masukkan nama, nombor telefon dan mesej anda.",
+    "sending": "Sedang menghantar…",
+    "sent": "Mesej anda telah dihantar.",
+    "sendError": "Mesej anda tidak dapat dihantar. Sila cuba lagi kemudian."
+  }
+}

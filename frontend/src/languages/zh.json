@@ -1,0 +1,24 @@
+{
+  "churchName": "在亞庇神的召會",
+  "login": "登入",
+  "register": "註冊",
+  "accountMenu": {"admin": "管理頁面", "account": "我的帳戶", "logout": "登出", "logoutFailed": "無法登出。"},
+  "home": "首頁",
+  "beliefs": "我們的信仰",
+  "churchNews": "召會通訊",
+  "events": "特會/成全",
+  "servicePerfecting": "事奉成全",
+  "offering": "奉獻",
+  "contact": "聯繫我們",
+  "contactPage": {
+    "intro": "請留下您的留言和電話號碼，方便我們與您聯繫。",
+    "name": "姓名",
+    "phone": "電話號碼",
+    "message": "留言",
+    "send": "傳送留言",
+    "requiredFields": "請填寫姓名、電話號碼和留言。",
+    "sending": "傳送中…",
+    "sent": "您的留言已傳送。",
+    "sendError": "目前無法傳送您的留言，請稍後再試。"
+  }
+}
